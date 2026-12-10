@@ -2,14 +2,14 @@
 
 **Table 1**. Translation of the *heading text* for Velho's model of the universe.			
 ~~~
-portugues	FIGURA DOS CORPOS CELESTES		
-deutsch		Darstellung der Himmelskörper.		
-english		Picture of the celestial bodies.
+Português	FIGURA DOS CORPOS CELESTES		
+Deutsch		Darstellung der Himmelskörper.		
+English		Picture of the celestial bodies.
 ~~~
 
 **Table 2**. Display and translation of the names of the *celestial bodies*.	
 ~~~
-Texto em portogues	deutsch		english
+Texto em português	deutsch		english
 
 TERRA			Erde		Earth
 AR			Luft		Air
