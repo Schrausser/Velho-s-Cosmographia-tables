@@ -8,8 +8,11 @@ See also Codazzi ([1964](http://www.jstor.org/stable/1150381)), p. 78) and Corte
 
 **Table 1**. Translation of the *headline* text.		
 ~~~
-portugues	FIGURA DOS CORPOS CELESTES			
-english		Picture of the celestial bodies.
+Language	Text
+
+Português	FIGURA DOS CORPOS CELESTES			
+English		Picture of the celestial bodies
+Deutsch		Darstellung der Himmelskörper
 ~~~
 
 **Table 2**. Display and translation of *sphere parameters* starting at the top right in a clockwise direction (c.f. Fig. 1).		
@@ -17,19 +20,20 @@ english		Picture of the celestial bodies.
 Parameter		Text	
 
 1) Arc length BL	Legoas de hu grao : e cada hu globo celeste
-                	Arc length per degree in legues.	
+                	Arc length per degree in legues  
 
-2) Circumference U	Legoas do mayor circulo de cada hu globo C'eleste.				
-          		Sphere circumference in legues.	
+2) Circumference U	Legoas do mayor circulo de cada hu globo C'eleste				
+          		Sphere circumference in legues  
 
-3) Diameter D		Legoas do diametro de cada hu globo celeste.	
-         		Sphere diameter in legues.	
+3) Diameter D		Legoas do diametro de cada hu globo celeste	
+         		Sphere diameter in legues  
 
-4) Width b		Legoas da gro sura de cada hu globo cesleste.	
-                	Sphere width in legues.	
+4) Width b		Legoas da gro sura de cada hu globo cesleste	
+                	Sphere width in legues  	
 	
-5) Distance d		Legoas ate o centro da terra ‐ de cada hu globo celeste.
-                	Distance from the center of the earth or sphere radius in legues.  
+5) Distance d		Legoas ate o centro da terra ‐ de cada hu globo celeste
+
+                	Distance from the center of the earth or sphere radius in legues  
 ~~~
 **Figure 1**. 		
 ![figure.\label{velho01}](velho01.png)
@@ -50,37 +54,37 @@ where radius $r$ (fol. 6r) equals distance $d$.
 
 **Table 3**. Translation of the *rotation* descriptions.		
 ~~~
-Texto em portogues		english
+Texto em português		English
 
 R. DA LVA			Orbital period of the Moon
-EN 27 DIAS E 8 ORAS		in 27 days and 8 hours.
+EN 27 DIAS E 8 ORAS		in 27 days and 8 hours
 
 R. DE MERCVRIO			Orbital period of Mercury
-EN 70 DIAS E 7 ORAS		in 70 days and 7 hours.
+EN 70 DIAS E 7 ORAS		in 70 days and 7 hours
 
 REVOLVCAO DE VENUS		Orbital period of Venus
-EN 273 DIAS E 23 ORAS		in 273 days and 23 hours.
+EN 273 DIAS E 23 ORAS		in 273 days and 23 hours
 
 REVOLVCAC DO SOL		Orbital period of the Sun
-EN 365 DIAS E SEIS ORAS		in 365 days and six hours.
+EN 365 DIAS E SEIS ORAS		in 365 days and six hours
 
 REVOLVCAO DE MARS		Orbital period of Mars
-EN DOVS ANNOS			in two years.
+EN DOVS ANNOS			in two years
 
 REVOLVCAO DO CEO D IVPITER	Orbital period of the Jupiter sky
-EN DOZE ANNOS			in twelve years.
+EN DOZE ANNOS			in twelve years
 
 REVOLVCAO DO CEO D SATVRNO	Orbital period of the Saturn sky
-EN TRINTA ANNOS			in thirty years.
+EN TRINTA ANNOS			in thirty years
 
 REVOLVCAO DO CEO DAS ES TRELAS	Orbital period of the starry sky
-EN 36000 ANOS			in 36000 years.
+EN 36000 ANOS			in 36000 years
 
 REVOLVCAO DO PRIMO		Orbital period of the first
-MOBILE EM 24 ORAS		mobile in 24 hours.
+MOBILE EM 24 ORAS		mobile in 24 hours
 
 CELVM EMPIREVM HABITACVLVM	Heaven of the home of
-DEI ET OMNIVM ELECTORUM		God and all chosen ones.
+DEI ET OMNIVM ELECTORUM		God and all chosen ones
 ~~~
 **Table 4**. Radius *r*, distances *d*, res., given in *Legoas* $L$ converted into kilometers *km*, with *Légua terrestre*[^1] $L_t=6.600km$ and *Légua antiga* $L_a=6.197km$ (c.f. Costa, [1994](http://historia_demografica.tripod.com/bhds/bhd1.htm#pesos)).
 [^1]:Land league in the colonial period of Brazil.
