@@ -9,7 +9,7 @@ English		Picture of the celestial bodies.
 
 **Table 2**. Display and translation of the names of the *celestial bodies*.	
 ~~~
-Texto em português	deutsch		english
+Texto em português	Deutsch		English
 
 TERRA			Erde		Earth
 AR			Luft		Air
