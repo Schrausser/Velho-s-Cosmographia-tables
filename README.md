@@ -35,7 +35,7 @@ Parameter		Text
 
                 	Distance from the center of the earth or sphere radius in legues  
 ~~~
-**Figure 1**. 		
+**Figure 1**. Sphere parameters arc length per degree, circumference, diameter, width, and radius/distance.
 ![figure.\label{velho01}](velho01.png)
 
 Arc length *BL* (fol. 7v) per degree $∡°$ is calculated by
@@ -108,7 +108,7 @@ Velho's universe up to the *firmament* therefore has a size that roughly extends
 For the corresponding *distances* or *sizes* of the spheres c.f. Fig. 2.  
 At this point it also becomes clear that, given the distances shown, it hardly makes any difference in the *overall* picture whether you place the Earth or the Sun in the center (see `velho_tab01`, `velho_tab02`, `velho_tab03` and `velho_tab04` tables).  
 
-**Figure 2**.
+**Figure 2**. At the scale Velho used, placing Earth or the Sun at the center makes little difference to the overall picture.
 ![figure.\label{velho02}](velho02.png)
 
 In this context see *Anaxagoras* and his concepts of the *primum mobile* and *nous* (c.f. Ferchius, [1646](https://doi.org/10.3931/e-rara-73987)), *Pythagoras‘* doctrine of *musica universalis* (c.f. Davis et al., [1901](https://archive.org/details/republicstatesma00plat_0/)) and *Plato’s* fifth *etheric* element, the *quintessence* (see e.g. Böckh, [1852](https://doi.org/10.3931/e-rara-90691)):
