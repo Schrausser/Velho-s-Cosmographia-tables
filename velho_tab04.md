@@ -361,8 +361,8 @@ $$y'=b⋅x^a,$$
 
 with $r=0.996$, $det=99.14\\%$ and $\overline{rf}=1.02$, where
 
-$a=1.13708$,  
-$b=0.99729$.
+$b=1.13708$,  
+$a=0.99729$.
 
 **Figure 2**. 	Power (trigonometric) regression, $y=VL$, $x=PT$.
 ![figure.\label{reg2}](reg2.jpg)
@@ -376,8 +376,8 @@ displacement $d=53642.94369$,
 
 as well as a power regression function (4) with $r=0.996$, $det=99.14\\%$ and $\overline{rf}=1.02$, where
 
-$a=0.95313$,  
-$b=0.99414$.
+$b=0.95313$,  
+$a=0.99414$.
 
 **Figure 3**. Regressions, $y=PT$, $x=VL$.
 ![figure.\label{reg3}](reg3.jpg)
