@@ -387,7 +387,12 @@ The model, or the distance values, of Velho *VL* from Earth to the Moon ($n=4$, 
 
 Velho’s distance values ​​*VL* from the Moon to the firmament - or, more precisely, to the stars of first magnitude ($n=8$, see Table 1) - can be predicted from Ptolemy’s model *PT* via a power regression, where  $VL=1.137 \cdot PT^{0.997}$, $r=0.996$, $det=99.14 \\%$, $\overline{rf}=1.02$ (s. Tab. 2-4, Fig. 2).
 
-Besides the inverse power function ($PT=0.953 \cdot VL^{0.994}$), Ptolemy's model *PT* is additionally trigonometrically predictable from Velho's model *VL*, where $PT=86528.469 \cdot  \sin (0.00001AS -0.669)+53642.944$, $\overline{rf}=1.01$ (s. Tab. 4, Fig. 3).
+Besides the inverse power function ($PT=0.953 \cdot VL^{0.994}$), Ptolemy's model *PT* is additionally trigonometrically predictable from Velho's model *VL*, where $PT=86528.469 \cdot  \sin (0.00001VL -0.669)+53642.944$, $\overline{rf}=1.01$ (s. Tab. 4, Fig. 3).
+
+**Figure 4**. Trigonometric regression, $y=PT$, $x=AS$.  
+![figure.\label{reg4}](reg4.jpg)
+
+Although it does not offer a good numerical match in terms of ratio factors ($\overline{rf}=5.32$, s. Tab. 4), Ptolemy’s model *PT* - in its prediction of parameters based on the actual system *AS* - nevertheless demonstrates a remarkably good fit to a trigonometric function, $PT=77215.288 \cdot  \sin (17.341-0.000006AS)+68644.477$, s. Fig. 4.
 
 Further regressions (1-6, 10) revealed only insufficient accordance; regressions 7, 8 and 9 showed overall good fits with $r^2\ge0.99$.
 
