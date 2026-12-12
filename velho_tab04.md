@@ -352,7 +352,7 @@ $b=8.87917×10^{-3}$,
 $c=-0.96118$,  
 displacement $d=193.13683$.
 
-**Figure 1**. Trigonometric regressions, $y=VL$, $x=AS$.  
+**Figure 1**. Trigonometric regression, $y=VL$, $x=AS$.  
 ![figure.\label{reg1}](reg1.jpg)
 
 For $y=VL$, $x=PT$ with $n=8$ resulted a power regression function (4)
@@ -379,7 +379,7 @@ as well as a power regression function (4) with $r=0.996$, $det=99.14\\%$ and $\
 $b=0.95313$,  
 $a=0.99414$.
 
-**Figure 3**. Trigonometric regressions, $y=PT$, $x=VL$.  
+**Figure 3**. Trigonometric regression, $y=PT$, $x=VL$.  
 ![figure.\label{reg3}](reg3.jpg)
 
 
