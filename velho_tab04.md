@@ -383,7 +383,7 @@ $a=0.99414$.
 ![figure.\label{reg3}](reg3.jpg)
 
 
-The model, or the distance values, of Velho *VL* from Earth to the Moon ($n=4$, see Table 1), can be predicted trigometrically in angle $\pi$ from the current distance parameters of the Solar System *AS*, where $VL=237.261 \cdot \sin (0.009AS -0.961)+193.137$, $\overline{rf}=1.00$, s. Fig. 1.
+The model, or the distance values, of Velho *VL* from Earth to the Moon ($n=4$, see Table 1), can be predicted trigonometrically in angle $\pi$ from the current distance parameters of the Solar System *AS*, where $VL=237.261 \cdot \sin (0.009AS -0.961)+193.137$, $\overline{rf}=1.00$, s. Fig. 1.
 
 Velho’s distance values ​​*VL* from the Moon to the firmament - or, more precisely, to the stars of first magnitude ($n=8$, see Table 1) - can be predicted from Ptolemy’s model *PT* via a power regression, where  $VL=1.137 \cdot PT^{0.997}$, $r=0.996$, $det=99.14 \\%$, $\overline{rf}=1.02$ (s. Tab. 2-4, Fig. 2).
 
