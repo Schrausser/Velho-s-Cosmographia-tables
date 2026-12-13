@@ -83,7 +83,7 @@ EN 36000 ANOS			in 36000 years
 REVOLVCAO DO PRIMO		Orbital period of the first
 MOBILE EM 24 ORAS		mobile in 24 hours
 
-CELVM EMPIREVM HABITACVLVM	Heaven of the home of
+CELVM EMPIREVM HABITACVLVM	Fiery heaven of the home of
 DEI ET OMNIVM ELECTORUM		God and all chosen ones
 ~~~
 **Table 4**. Radius *r*, distances *d*, res., given in *Legoas* $L$ converted into kilometers *km*, with *Légua terrestre*[^1] $L_t=6.600km$ and *Légua antiga* $L_a=6.197km$ (c.f. Costa, [1994](http://historia_demografica.tripod.com/bhds/bhd1.htm#pesos)).
