@@ -13,7 +13,7 @@ EN 70 DIAS E 7 ORAS		in 70 Tagen und 7 Stunden.	in 70 days and 7 hours.
 REVOLVCAO DE VENUS		Umlaufzeit der Venus		Orbital period of Venus
 EN 273 DIAS E 23 ORAS		in 273 Tagen und 23 Stunden.	in 273 days and 23 hours.
 		
-REVOLVCAC DO SOL		Umlaufzeit der Sonne		Orbital period of the Sun
+REVOLVCAO DO SOL		Umlaufzeit der Sonne		Orbital period of the Sun
 EN 365 DIAS E SEIS ORAS		in 365 Tagen und sechs Stunden.	in 365 days and six hours.
 		
 REVOLVCAO DE MARS		Umlaufzeit des Mars		Orbital period of Mars

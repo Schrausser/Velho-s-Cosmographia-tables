@@ -165,7 +165,7 @@ Jupiter		9984062,500000000	0,00000000	4767312,500000000	0,00000000	0		0
 Saturno		15869375,000000000	0,00000000	5885312,500000000	0,00000000	0		0
 Firmamento	32208750,000000000	0,00000000	16339375,000000000	0,00000000	0		0
 ~~~
-¹) a notable inconsistency related to $\pi_0$ is given at *Mercurio*, $U' vs.U=\frac{5970240}{7}  vs.  \frac{5970250}{7}$.  
+¹) a notable inconsistency related to $\pi_0$ is given at *Mercurio*, $U' vs.U_0=\frac{5970240}{7}  vs.  \frac{5970250}{7}$.  
 ²) further inconsistencies at *Fogo, Luna* and *Sol, Venus*.
 
 
