@@ -2,7 +2,7 @@
 
 **Table 1**. Translation of the *heading text* for Velho's model of the universe.			
 ~~~
-Português	FIGURA DOS CORPOS CELESTES		
+Português	FIGVRA DOS CORPOS CELESTES		
 Deutsch		Darstellung der Himmelskörper.		
 English		Picture of the celestial bodies.
 ~~~
@@ -14,7 +14,7 @@ Texto em português	Deutsch		English
 TERRA			Erde		Earth
 AR			Luft		Air
 FOGO			Feuer		Fire
-LVNA, LVA		Mond		Moon
+LVNA			Mond		Moon
 MERCVRIO		Merkur		Mercury
 VENVS			Venus		Venus
 SOL			Sonne		Sun
@@ -44,7 +44,7 @@ with U = πD					Sphärenumfang in Leguas.
 with D = 2r					Sphärendurchmesser in Leguas.	
 				english:	Sphere diameter in legues.	
 
-4) Width b					Legoas da gro sura de cada hu globo cesleste.	
+4) Width b					Legoas da grosura de cada hu globo cesleste.	
 				deutsch:	Leguas von der Dicke jedes () Himmelsgewölbes	
 where b(n) = r(n)-r(n-1)			Sphärenbreite in Leguas.	
 				english:	Sphere width in legues.	
