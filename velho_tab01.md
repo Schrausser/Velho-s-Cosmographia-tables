@@ -93,7 +93,7 @@ Mercurio		2369,143	852892,857	271375,000	83552,250	135687,500
 Venus			13160,667	4737857,143	1507500,000	620562,500	753750,000
 Sol			17532,333	6311642,857	2008250,000	247875,000	1004125,000
 Mars			91086,100	32791000,000	10433500,000	4212625,000	5216750,000
-Jupiter			174324,900	62756964,286	19968125,00¹	4767312,500	9984062,500
+Jupiter			174324,111	62756964,286	19968125,00¹	4767312,500	9984062,500
 Saturno			277084,333	99750357,143	31738750,000	5885312,500	15869375,000
 Firmamento		562375,000	202455000,000	64417500,000	16339375,000	32208750,000
 ~~~
@@ -165,8 +165,12 @@ Jupiter		9984062,500000000	0,00000000	4767312,500000000	0,00000000	0		0
 Saturno		15869375,000000000	0,00000000	5885312,500000000	0,00000000	0		0
 Firmamento	32208750,000000000	0,00000000	16339375,000000000	0,00000000	0		0
 ~~~
-¹) an inconsistency related to $\pi_0$ is given at *Mercury*.  
-²) further inconsistencies.
+¹) a notable inconsistency related to $\pi_0$ is given at *Mercurio*, $U' vs.U=\frac{5970240}{7}  vs.  \frac{5970250}{7}$.  
+²) further inconsistencies at *Fogo, Luna* and *Sol, Venus*.
+
+
+
+
 
 **Figure 1**. Regarding the (intended) parameter inconsistencies in Table 7: the assumption of a hypothetically suggested shift in the orbits of Mercury and Venus in relation to absolute scales and their respective distances from the Sun and the Moon.  
 ![figure.\label{velho03}](velho03.png)
