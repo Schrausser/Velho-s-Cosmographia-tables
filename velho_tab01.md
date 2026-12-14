@@ -169,9 +169,6 @@ Firmamento	32208750,000000000	0,00000000	16339375,000000000	0,00000000	0		0
 ²) further inconsistencies at *Fogo, Luna* and *Sol, Venus*.
 
 
-
-
-
-**Figure 1**. Regarding the (intended) parameter inconsistencies in Table 7: the assumption of a hypothetically suggested shift in the orbits of Mercury and Venus in relation to absolute scales and their respective distances from the Sun and the Moon.  
+**Figure 1**. Regarding the (intended) parameter inconsistencies shown in Table 7, consider a possible assumption of a hypothetically suggested shift in the orbits of Mercury and Venus in relation to scales and their respective distances from the Sun.
 ![figure.\label{velho03}](velho03.png)
 
