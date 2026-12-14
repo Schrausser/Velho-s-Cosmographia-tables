@@ -10,7 +10,7 @@ See also Codazzi ([1964](http://www.jstor.org/stable/1150381)), p. 78) and Corte
 ~~~
 Language	Text
 
-Português	FIGURA DOS CORPOS CELESTES			
+Português	FIGVRA DOS CORPOS CELESTES			
 English		Picture of the celestial bodies
 Deutsch		Darstellung der Himmelskörper
 ~~~
@@ -28,7 +28,7 @@ Parameter		Text
 3) Diameter D		Legoas do diametro de cada hu globo celeste	
          		Sphere diameter in legues  
 
-4) Width b		Legoas da gro sura de cada hu globo cesleste	
+4) Width b		Legoas da grosura de cada hu globo cesleste	
                 	Sphere width in legues  	
 	
 5) Distance d		Legoas ate o centro da terra ‐ de cada hu globo celeste
